@@ -1,5 +1,11 @@
 # CryptoLab-Pro — Cryptography Learning Lab
 
+## Project artwork
+
+![Illustrative artwork for CryptoLab-Pro](./docs/assets/project-visual.svg)
+
+> **Visual note:** Original conceptual artwork, not a screenshot or evidence of a live cryptographic operation.
+
 CryptoLab-Pro is an Arabic, browser-based educational cryptography lab. It focuses on a small set of working experiments rather than a crowded dashboard. Cryptographic operations run locally in the browser through the Web Crypto API.
 
 **Owner:** Arfat Alkamali  
